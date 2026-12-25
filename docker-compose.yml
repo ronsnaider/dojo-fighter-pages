@@ -1,0 +1,30 @@
+services:
+  dojo-fighter:
+    image: nginx:alpine
+    container_name: dojo-fighter-web
+    restart: unless-stopped
+    volumes:
+      - ./www:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    expose:
+      - '80'
+    networks:
+      - coolify
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=coolify
+      - traefik.http.middlewares.dojo-fighter-redirect.redirectscheme.scheme=https
+      - traefik.http.routers.http-dojo-fighter.entryPoints=http
+      - traefik.http.routers.http-dojo-fighter.middlewares=dojo-fighter-redirect
+      - 'traefik.http.routers.http-dojo-fighter.rule=Host(`dojo.vigiatracker.com`) && PathPrefix(`/`)'
+      - traefik.http.routers.http-dojo-fighter.service=dojo-fighter-svc
+      - traefik.http.routers.https-dojo-fighter.entryPoints=https
+      - 'traefik.http.routers.https-dojo-fighter.rule=Host(`dojo.vigiatracker.com`) && PathPrefix(`/`)'
+      - traefik.http.routers.https-dojo-fighter.service=dojo-fighter-svc
+      - traefik.http.routers.https-dojo-fighter.tls=true
+      - traefik.http.routers.https-dojo-fighter.tls.certresolver=letsencrypt
+      - traefik.http.services.dojo-fighter-svc.loadbalancer.server.port=80
+
+networks:
+  coolify:
+    external: true

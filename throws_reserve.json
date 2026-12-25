@@ -1,0 +1,193 @@
+{
+  "sourceVideo": "https://www.youtube.com/watch?v=3zhFn4vENVM",
+  "description": "Catálogo completo de agarres inspirados en Street Fighter 6 (All Characters Throws). Los agarres asignados están activos en los 5 luchadores actuales; la reserva guarda el resto para asignarlos a nuevos personajes.",
+  "assigned": {
+    "guerrero": {
+      "forward": {
+        "id": "ryu_seoi_nage",
+        "origin": "Ryu (Forward Throw)",
+        "name": "Seoi Nage!",
+        "direction": "forward",
+        "swapSides": false,
+        "duration": 1.35,
+        "damage": 18,
+        "arcHeight": 1.15,
+        "endOffset": 1.45,
+        "victimFlipRad": 2.35,
+        "attackerTiltRad": 0.42,
+        "attackerAnim": "Punching",
+        "shockColor": "0xfacc15"
+      },
+      "back": {
+        "id": "ryu_tomoe_nage",
+        "origin": "Ryu (Back Throw)",
+        "name": "Tomoe Nage!",
+        "direction": "back",
+        "swapSides": true,
+        "duration": 1.45,
+        "damage": 18,
+        "arcHeight": 1.45,
+        "endOffset": -1.55,
+        "victimFlipRad": 4.712,
+        "attackerTiltRad": -1.38,
+        "attackerAnim": "FrontKick",
+        "shockColor": "0xe2e8f0"
+      }
+    },
+    "vanguard": {
+      "forward": {
+        "id": "zangief_power_slam",
+        "origin": "Zangief / Marisa (Forward Throw)",
+        "name": "Borscht Slam!",
+        "direction": "forward",
+        "swapSides": false,
+        "duration": 1.50,
+        "damage": 21,
+        "arcHeight": 1.65,
+        "endOffset": 1.50,
+        "victimFlipRad": 3.14,
+        "attackerTiltRad": -0.35,
+        "attackerAnim": "Uppercut",
+        "shockColor": "0xf97316"
+      },
+      "back": {
+        "id": "guile_german_suplex",
+        "origin": "Guile / Zangief (Back Throw)",
+        "name": "German Suplex!",
+        "direction": "back",
+        "swapSides": true,
+        "duration": 1.45,
+        "damage": 20,
+        "arcHeight": 1.35,
+        "endOffset": -1.45,
+        "victimFlipRad": 4.712,
+        "attackerTiltRad": -1.25,
+        "attackerAnim": "Uppercut",
+        "shockColor": "0xef4444"
+      }
+    },
+    "ninja": {
+      "forward": {
+        "id": "kimberly_izuna_drop",
+        "origin": "Kimberly (Forward Throw)",
+        "name": "Izuna Drop!",
+        "direction": "forward",
+        "swapSides": false,
+        "duration": 1.30,
+        "damage": 17,
+        "arcHeight": 1.50,
+        "endOffset": 1.40,
+        "victimFlipRad": 3.80,
+        "attackerTiltRad": 0.55,
+        "attackerAnim": "FlyingKick",
+        "shockColor": "0x38bdf8"
+      },
+      "back": {
+        "id": "kimberly_kaiten_throw",
+        "origin": "Kimberly (Back Throw)",
+        "name": "Kaiten Nage!",
+        "direction": "back",
+        "swapSides": true,
+        "duration": 1.35,
+        "damage": 18,
+        "arcHeight": 1.40,
+        "endOffset": -1.50,
+        "victimFlipRad": 4.712,
+        "attackerTiltRad": -1.10,
+        "attackerAnim": "HurricaneKick",
+        "shockColor": "0x38bdf8"
+      }
+    },
+    "mutant": {
+      "forward": {
+        "id": "blanka_savage_slam",
+        "origin": "Blanka / E. Honda (Forward Throw)",
+        "name": "Savage Slam!",
+        "direction": "forward",
+        "swapSides": false,
+        "duration": 1.45,
+        "damage": 20,
+        "arcHeight": 1.25,
+        "endOffset": 1.55,
+        "victimFlipRad": 2.90,
+        "attackerTiltRad": 0.48,
+        "attackerAnim": "Hook",
+        "shockColor": "0x84cc16"
+      },
+      "back": {
+        "id": "blanka_beast_roll",
+        "origin": "Blanka (Back Throw)",
+        "name": "Beast Roll Throw!",
+        "direction": "back",
+        "swapSides": true,
+        "duration": 1.40,
+        "damage": 19,
+        "arcHeight": 1.55,
+        "endOffset": -1.50,
+        "victimFlipRad": 4.712,
+        "attackerTiltRad": -1.30,
+        "attackerAnim": "FrontKick",
+        "shockColor": "0x84cc16"
+      }
+    },
+    "maria": {
+      "forward": {
+        "id": "manon_leg_scissor",
+        "origin": "Manon / Chun-Li (Forward Throw)",
+        "name": "Rasteira Toss!",
+        "direction": "forward",
+        "swapSides": false,
+        "duration": 1.35,
+        "damage": 18,
+        "arcHeight": 1.30,
+        "endOffset": 1.45,
+        "victimFlipRad": 3.14,
+        "attackerTiltRad": -0.45,
+        "attackerAnim": "BarridoBajo",
+        "shockColor": "0xec4899"
+      },
+      "back": {
+        "id": "cammy_spiral_throw",
+        "origin": "Cammy / Juri (Back Throw)",
+        "name": "Spiral Heel Toss!",
+        "direction": "back",
+        "swapSides": true,
+        "duration": 1.35,
+        "damage": 18,
+        "arcHeight": 1.50,
+        "endOffset": -1.55,
+        "victimFlipRad": 4.712,
+        "attackerTiltRad": -1.25,
+        "attackerAnim": "RoundhouseKick",
+        "shockColor": "0xec4899"
+      }
+    }
+  },
+  "reserve": [
+    { "id": "luke_slam", "origin": "Luke (Forward Throw)", "name": "Sweeper Slam!", "direction": "forward", "swapSides": false, "duration": 1.35, "damage": 18, "arcHeight": 1.10, "endOffset": 1.45, "victimFlipRad": 2.40, "attackerTiltRad": 0.38, "attackerAnim": "Punching", "shockColor": "0x38bdf8", "status": "reserved" },
+    { "id": "luke_back_throw", "origin": "Luke (Back Throw)", "name": "Snapshot Suplex!", "direction": "back", "swapSides": true, "duration": 1.40, "damage": 18, "arcHeight": 1.35, "endOffset": -1.50, "victimFlipRad": 4.712, "attackerTiltRad": -1.25, "attackerAnim": "Uppercut", "shockColor": "0x38bdf8", "status": "reserved" },
+    { "id": "jamie_fwd_throw", "origin": "Jamie (Forward Throw)", "name": "Drunken Palm Toss!", "direction": "forward", "swapSides": false, "duration": 1.35, "damage": 17, "arcHeight": 1.15, "endOffset": 1.45, "victimFlipRad": 2.60, "attackerTiltRad": 0.40, "attackerAnim": "Punching", "shockColor": "0xf59e0b", "status": "reserved" },
+    { "id": "jamie_back_throw", "origin": "Jamie (Back Throw)", "name": "Breakdance Flip!", "direction": "back", "swapSides": true, "duration": 1.40, "damage": 18, "arcHeight": 1.45, "endOffset": -1.50, "victimFlipRad": 4.712, "attackerTiltRad": -1.30, "attackerAnim": "HurricaneKick", "shockColor": "0xf59e0b", "status": "reserved" },
+    { "id": "chunli_fwd_throw", "origin": "Chun-Li (Forward Throw)", "name": "Koshuto!", "direction": "forward", "swapSides": false, "duration": 1.30, "damage": 18, "arcHeight": 1.25, "endOffset": 1.40, "victimFlipRad": 3.00, "attackerTiltRad": 0.45, "attackerAnim": "FrontKick", "shockColor": "0x60a5fa", "status": "reserved" },
+    { "id": "chunli_back_throw", "origin": "Chun-Li (Back Throw)", "name": "Taiji Vault!", "direction": "back", "swapSides": true, "duration": 1.35, "damage": 18, "arcHeight": 1.45, "endOffset": -1.50, "victimFlipRad": 4.712, "attackerTiltRad": -1.15, "attackerAnim": "RoundhouseKick", "shockColor": "0x60a5fa", "status": "reserved" },
+    { "id": "guile_fwd_throw", "origin": "Guile (Forward Throw)", "name": "Dragon Suplex!", "direction": "forward", "swapSides": false, "duration": 1.40, "damage": 19, "arcHeight": 1.30, "endOffset": 1.45, "victimFlipRad": 2.80, "attackerTiltRad": -0.35, "attackerAnim": "Uppercut", "shockColor": "0xfacc15", "status": "reserved" },
+    { "id": "juri_fwd_throw", "origin": "Juri (Forward Throw)", "name": "Choking Heel!", "direction": "forward", "swapSides": false, "duration": 1.35, "damage": 18, "arcHeight": 1.20, "endOffset": 1.45, "victimFlipRad": 2.90, "attackerTiltRad": 0.35, "attackerAnim": "FrontKick", "shockColor": "0xa855f7", "status": "reserved" },
+    { "id": "juri_back_throw", "origin": "Juri (Back Throw)", "name": "Feng Shui Toss!", "direction": "back", "swapSides": true, "duration": 1.35, "damage": 18, "arcHeight": 1.50, "endOffset": -1.55, "victimFlipRad": 4.712, "attackerTiltRad": -1.25, "attackerAnim": "MmaKick1", "shockColor": "0xa855f7", "status": "reserved" },
+    { "id": "ken_fwd_throw", "origin": "Ken (Forward Throw)", "name": "Knee Bash!", "direction": "forward", "swapSides": false, "duration": 1.30, "damage": 18, "arcHeight": 1.10, "endOffset": 1.45, "victimFlipRad": 2.50, "attackerTiltRad": 0.45, "attackerAnim": "FrontKick", "shockColor": "0xef4444", "status": "reserved" },
+    { "id": "ken_back_throw", "origin": "Ken (Back Throw)", "name": "Hell Wheel!", "direction": "back", "swapSides": true, "duration": 1.40, "damage": 18, "arcHeight": 1.45, "endOffset": -1.55, "victimFlipRad": 4.712, "attackerTiltRad": -1.35, "attackerAnim": "FrontKick", "shockColor": "0xef4444", "status": "reserved" },
+    { "id": "dhalsim_fwd_throw", "origin": "Dhalsim (Forward Throw)", "name": "Yoga Smash!", "direction": "forward", "swapSides": false, "duration": 1.40, "damage": 18, "arcHeight": 1.30, "endOffset": 1.50, "victimFlipRad": 2.80, "attackerTiltRad": 0.35, "attackerAnim": "Punching", "shockColor": "0xf97316", "status": "reserved" },
+    { "id": "dhalsim_back_throw", "origin": "Dhalsim (Back Throw)", "name": "Yoga Teleport Toss!", "direction": "back", "swapSides": true, "duration": 1.40, "damage": 18, "arcHeight": 1.50, "endOffset": -1.55, "victimFlipRad": 4.712, "attackerTiltRad": -1.15, "attackerAnim": "FrontKick", "shockColor": "0xf97316", "status": "reserved" },
+    { "id": "ehonda_fwd_throw", "origin": "E. Honda (Forward Throw)", "name": "Sabaori Bearhug!", "direction": "forward", "swapSides": false, "duration": 1.45, "damage": 20, "arcHeight": 1.15, "endOffset": 1.45, "victimFlipRad": 2.50, "attackerTiltRad": 0.30, "attackerAnim": "Hook", "shockColor": "0x38bdf8", "status": "reserved" },
+    { "id": "ehonda_back_throw", "origin": "E. Honda (Back Throw)", "name": "Tawara Throw!", "direction": "back", "swapSides": true, "duration": 1.45, "damage": 20, "arcHeight": 1.55, "endOffset": -1.55, "victimFlipRad": 4.712, "attackerTiltRad": -1.30, "attackerAnim": "Uppercut", "shockColor": "0x38bdf8", "status": "reserved" },
+    { "id": "deejay_fwd_throw", "origin": "Dee Jay (Forward Throw)", "name": "Rhythm Slam!", "direction": "forward", "swapSides": false, "duration": 1.35, "damage": 18, "arcHeight": 1.25, "endOffset": 1.45, "victimFlipRad": 2.80, "attackerTiltRad": 0.40, "attackerAnim": "Punching", "shockColor": "0xfacc15", "status": "reserved" },
+    { "id": "deejay_back_throw", "origin": "Dee Jay (Back Throw)", "name": "Funky Flip!", "direction": "back", "swapSides": true, "duration": 1.40, "damage": 18, "arcHeight": 1.45, "endOffset": -1.55, "victimFlipRad": 4.712, "attackerTiltRad": -1.25, "attackerAnim": "RoundhouseKick", "shockColor": "0xfacc15", "status": "reserved" },
+    { "id": "manon_back_throw", "origin": "Manon (Back Throw)", "name": "Grand Jete Toss!", "direction": "back", "swapSides": true, "duration": 1.45, "damage": 19, "arcHeight": 1.60, "endOffset": -1.55, "victimFlipRad": 4.712, "attackerTiltRad": -1.20, "attackerAnim": "RoundhouseKick", "shockColor": "0xec4899", "status": "reserved" },
+    { "id": "marisa_fwd_throw", "origin": "Marisa (Forward Throw)", "name": "Enforcer Slam!", "direction": "forward", "swapSides": false, "duration": 1.45, "damage": 21, "arcHeight": 1.55, "endOffset": 1.55, "victimFlipRad": 3.14, "attackerTiltRad": 0.45, "attackerAnim": "Hook", "shockColor": "0xf59e0b", "status": "reserved" },
+    { "id": "marisa_back_throw", "origin": "Marisa (Back Throw)", "name": "Colosseum Throw!", "direction": "back", "swapSides": true, "duration": 1.45, "damage": 20, "arcHeight": 1.45, "endOffset": -1.55, "victimFlipRad": 4.712, "attackerTiltRad": -1.30, "attackerAnim": "Uppercut", "shockColor": "0xf59e0b", "status": "reserved" },
+    { "id": "jp_fwd_throw", "origin": "JP (Forward Throw)", "name": "Bylina Cane Toss!", "direction": "forward", "swapSides": false, "duration": 1.35, "damage": 18, "arcHeight": 1.25, "endOffset": 1.55, "victimFlipRad": 2.90, "attackerTiltRad": 0.30, "attackerAnim": "Punching", "shockColor": "0x9333ea", "status": "reserved" },
+    { "id": "jp_back_throw", "origin": "JP (Back Throw)", "name": "Amnesia Repel!", "direction": "back", "swapSides": true, "duration": 1.40, "damage": 18, "arcHeight": 1.45, "endOffset": -1.55, "victimFlipRad": 4.712, "attackerTiltRad": -1.15, "attackerAnim": "Uppercut", "shockColor": "0x9333ea", "status": "reserved" },
+    { "id": "lily_fwd_throw", "origin": "Lily (Forward Throw)", "name": "Wind Spirit Toss!", "direction": "forward", "swapSides": false, "duration": 1.35, "damage": 17, "arcHeight": 1.35, "endOffset": 1.45, "victimFlipRad": 3.14, "attackerTiltRad": 0.40, "attackerAnim": "Punching", "shockColor": "0x2dd4bf", "status": "reserved" },
+    { "id": "lily_back_throw", "origin": "Lily (Back Throw)", "name": "Condor Flip!", "direction": "back", "swapSides": true, "duration": 1.40, "damage": 18, "arcHeight": 1.50, "endOffset": -1.55, "victimFlipRad": 4.712, "attackerTiltRad": -1.25, "attackerAnim": "HurricaneKick", "shockColor": "0x2dd4bf", "status": "reserved" },
+    { "id": "cammy_fwd_throw", "origin": "Cammy (Forward Throw)", "name": "Hooligan Slam!", "direction": "forward", "swapSides": false, "duration": 1.30, "damage": 18, "arcHeight": 1.40, "endOffset": 1.45, "victimFlipRad": 3.40, "attackerTiltRad": 0.50, "attackerAnim": "FlyingKick", "shockColor": "0x22c55e", "status": "reserved" }
+  ]
+}
